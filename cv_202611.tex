@@ -203,15 +203,24 @@
 %}
 \tagged{GISCV}{
 {\JobTitle}
-with 10+ years of experience in the design and deployment of web GIS applications,
-spatial APIs, and data systems for transportation, telecommunications, and utility
-infrastructure.
-Deep expertise in architecture, from requirements and schema design through
-deployment and support.
-Hands-on experience in integration of business systems and external datasets with
-GIS applications.
-Proficiency in performance tuning, code review, and mentorship of junior developers.
+with 10+ years of experience in spatial analysis, cartography, and data management
+for transportation, telecommunications, utility, and environmental projects.
+Deep expertise in geodatabase design, metadata, and QA/QC of geospatial deliverables.
+Hands-on experience in web maps, dashboards, and mobile field collection.
+Proficiency in automation of repeatable, well-documented workflows.
+Proven ability to communicate findings to technical and nontechnical audiences.
 }
+%\tagged{GISCV}{
+%{\JobTitle}
+%with 10+ years of experience in the design and deployment of web GIS applications,
+%spatial APIs, and data systems for transportation, telecommunications, and utility
+%infrastructure.
+%Deep expertise in architecture, from requirements and schema design through
+%deployment and support.
+%Hands-on experience in integration of business systems and external datasets with
+%GIS applications.
+%Proficiency in performance tuning, code review, and mentorship of junior developers.
+%}
 %\tagged{GISCV}{
 %{\JobTitle}
 %with 10+ years of experience in the design and deployment of geospatial data
@@ -262,28 +271,74 @@ Proficiency in performance tuning, code review, and mentorship of junior develop
 %            Agile, Jira sprint planning, requirements gathering, feasibility analysis, \linebreak
 %            software evaluation, technical documentation and user manuals
         Languages:&
-            Python, SQL, JavaScript, HTML/CSS, XML, JSON/GeoJSON
-            \\[15pt]
+            Python, ArcPy, SQL, JavaScript
+            \\ \noalign{\vspace{6pt}}
         Esri:&
-            ArcGIS Pro/Online/Enterprise, ArcGIS API for Python/JavaScript, ArcPy
-            \\[15pt]
+            ArcGIS Pro/Online/Enterprise/Dashboards/API, Experience Builder, \linebreak
+            Field Maps, Survey123, ModelBuilder, Arcade
+            \\ \noalign{\vspace{6pt}}
         Open Source:&
-            QGIS, GeoServer, OpenLayers, Leaflet, GDAL/OGR, GeoPandas
-            \\[15pt]
-        Databases:&
-            PostgreSQL/PostGIS, SQL Server, schema design, indexing, query optimization
-            \\[15pt]
-        Services \& Integration:&
-            REST, OpenAPI/Swagger, FastAPI, FME Flow, geocoding, authentication, \linebreak
-            role-based access control, encryption
-            \\[15pt]
-        Cloud \& Delivery:&
-            Azure (Functions, DevOps), AWS, Docker, Git, CI/CD, PyTest, profiling, \linebreak
-            monitoring, Linux/bash
-            \\[15pt]
+            QGIS, GDAL/OGR, GeoPandas, Rasterio
+            \\ \noalign{\vspace{6pt}}
+        Databases \& Formats:&
+            PostgreSQL/PostGIS, SQL Server, geodatabase design, FGDC metadata, \linebreak
+            CAD/AutoCAD, KML/KMZ, raster/imagery
+            \\ \noalign{\vspace{6pt}}
+        Automation:&
+            FME Flow, Git, Linux/bash
+            \\ \noalign{\vspace{6pt}}
         Methods:&
-            Agile (Scrum, Jira), requirements gathering, technical documentation, \linebreak
-            Microsoft Teams/SharePoint
+            Spatial analysis, cartography, coordinate systems, QA/QC, peer review, \linebreak
+            requirements gathering, technical reports, Agile (Scrum, Jira)
+            \\ \noalign{\vspace{6pt}}
+        Microsoft:&
+            Office (Excel, Word, PowerPoint)
+%        Languages:&
+%            Python, ArcPy, SQL, JavaScript, HTML/CSS, XML, JSON/GeoJSON
+%            \\ \noalign{\vspace{6pt}}
+%        Esri:&
+%            ArcGIS Pro/Online/Enterprise/Dashboards/API, Experience Builder, \linebreak
+%            Field Maps, Survey123, ModelBuilder, Arcade
+%            \\ \noalign{\vspace{6pt}}
+%        Open Source:&
+%            QGIS, GeoServer, GDAL/OGR, GeoPandas, Rasterio, Leaflet
+%            \\ \noalign{\vspace{6pt}}
+%        Databases \& Formats:&
+%            PostgreSQL/PostGIS, SQL Server, geodatabase design, FGDC metadata, \linebreak
+%            CAD/AutoCAD, KML/KMZ, raster/imagery
+%            \\ \noalign{\vspace{6pt}}
+%        Automation \& Cloud:&
+%            FME Flow, REST, Azure, AWS, Docker, Git, CI/CD, PyTest, Linux/bash
+%            \\ \noalign{\vspace{6pt}}
+%        Methods:&
+%            Spatial analysis, cartography, coordinate systems, QA/QC, peer review, \linebreak
+%            requirements gathering, technical reports, Agile (Scrum, Jira)
+%            \\ \noalign{\vspace{6pt}}
+%        Microsoft:&
+%            Office (Excel, Word, PowerPoint), Teams, SharePoint
+%        Languages:&
+%            Python, SQL, JavaScript, HTML/CSS, XML, JSON/GeoJSON
+%            \\[15pt]
+%        Esri:&
+%            ArcGIS Pro/Online/Enterprise, ArcGIS API for Python/JavaScript, ArcPy
+%            \\[15pt]
+%        Open Source:&
+%            QGIS, GeoServer, OpenLayers, Leaflet, GDAL/OGR, GeoPandas
+%            \\[15pt]
+%        Databases:&
+%            PostgreSQL/PostGIS, SQL Server, schema design, indexing, query optimization
+%            \\[15pt]
+%        Services \& Integration:&
+%            REST, OpenAPI/Swagger, FastAPI, FME Flow, geocoding, authentication, \linebreak
+%            role-based access control, encryption
+%            \\[15pt]
+%        Cloud \& Delivery:&
+%            Azure (Functions, DevOps), AWS, Docker, Git, CI/CD, PyTest, profiling, \linebreak
+%            monitoring, Linux/bash
+%            \\[15pt]
+%        Methods:&
+%            Agile (Scrum, Jira), requirements gathering, technical documentation, \linebreak
+%            Microsoft Teams/SharePoint
 %        Languages:&
 %            Python, SQL, JavaScript, HTML/CSS, FastAPI, GeoPandas
 %            \\[15pt]
@@ -414,21 +469,34 @@ Proficiency in performance tuning, code review, and mentorship of junior develop
     {July 2025 -- Present}
 
 \begin{jobtasklist}
-    \item Designed back-end ETL workflows (FME Flow and Python) and REST APIs from
-            client requirements, processing \impt{millions of features} daily for an
-            Esri Utility Network migration.
-%   \item Translated client requirements into ETL pipelines 
+    \item Designed ETL workflows (FME Flow and Python) and REST APIs from client
+            requirements, processing \impt{millions of features} daily to migrate utility
+            data to the Esri Utility Network.
+%   \item Designed back-end ETL workflows (FME Flow and Python) and REST APIs from
+%            client requirements, processing \impt{millions of features} daily for an
+%            Esri Utility Network migration.
+%   \item Translated client requirements into ETL pipelines
 %            (FME Flow and Python) and REST APIs that process \impt{millions of utility network features}
 %            daily for an Esri Utility Network migration.
-    \item Built Python data pipelines on AWS, using GitHub Copilot for code generation,
-            testing, and review.
+    \item Built Python data pipelines on AWS with Git, PyTest unit tests, and GitHub-based
+            CI/CD to speed releases and catch regressions early. Used GitHub Copilot for code
+            generation and review.
+%   \item Built Python data pipelines on AWS, using GitHub Copilot for code generation,
+%            testing, and review.
 %    \item Partnered with utility stakeholders to analyze client needs
 %            and optimize operational efficiency,
 %            designing scalable FME/Python ETL pipelines and REST APIs
 %            \impt{processing millions of daily features} during an Esri Utility Network migration.
-    \item Set up a development pipeline consisting of Git version control, PyTest unit
-            tests, and GitHub-based CI/CD for \impt{custom ArcGIS Pro Python toolboxes} and
-            ArcPy automation, to speed releases and catch regressions early.
+    \item Developed a \impt{Python QA/QC library} that added and managed features in ArcGIS
+            Enterprise via the ArcGIS REST API to verify their propagation through automated
+            data integration processes.
+%   \item Developed \impt{custom ArcGIS Pro Python toolboxes} and ArcPy automation.
+%    \item Set up a development pipeline with Git version control, PyTest unit
+%            tests, and GitHub-based CI/CD for \impt{custom ArcGIS Pro Python toolboxes} and
+%            ArcPy automation, to speed releases and catch regressions early.
+%   \item Set up a development pipeline consisting of Git version control, PyTest unit
+%            tests, and GitHub-based CI/CD for \impt{custom ArcGIS Pro Python toolboxes} and
+%            ArcPy automation, to speed releases and catch regressions early.
 %   \item Set up a development pipeline of Git version control, PyTest unit tests, and
 %            GitHub-based CI/CD for \impt{custom ArcGIS Pro Python toolboxes} and ArcPy
 %            automation, to speed releases and catch regressions early.
@@ -449,10 +517,14 @@ Proficiency in performance tuning, code review, and mentorship of junior develop
 %    \item Designed and implemented robust spatial ETL pipelines with Python, and ArcPy.
 %            Integrated diverse geospatial datasets and to streamline data flow,
 %            significantly \impt{enhancing data reliability} and reducing manual intervention.
-    \item Automated CRS transformation, normalization, and validation of
-            \impt{high-volume vector data} with Python and ArcPy to protect data integrity
-            and accuracy. Published and managed hosted feature layers in ArcGIS Online and
-            Portal for ArcGIS via REST APIs.
+    \item Automated coordinate system transformation, normalization, and QA/QC of
+            \impt{high-volume vector data} with Python and ArcPy to protect spatial accuracy
+            and data integrity. Published and managed hosted feature layers in ArcGIS Online
+            and Portal for ArcGIS via REST APIs.
+%   \item Automated CRS transformation, normalization, and validation of
+%            \impt{high-volume vector data} with Python and ArcPy to protect data integrity
+%            and accuracy. Published and managed hosted feature layers in ArcGIS Online and
+%            Portal for ArcGIS via REST APIs.
 %   \item Automated CRS transformation, normalization, and validation of
 %            \impt{high-volume vector data} with Python and ArcPy.
 %            Published and managed hosted feature layers in ArcGIS Online and Portal for ArcGIS
@@ -467,8 +539,11 @@ Proficiency in performance tuning, code review, and mentorship of junior develop
 %            consumption by \impt{optimizing data transfer processes} to ArcGIS Online
 %            (AGOL) and ArcGIS Enterprise Portal, ensuring real-time data
 %            availability for planning and public safety teams.
-    \item Optimized FME Flow transfers of over \impt{100,000 geospatial features daily}
-            to keep enterprise web maps current.
+    \item Optimized FME Flow workspaces that transferred over \impt{100,000 geospatial features
+            daily}, integrating enterprise applications and delivering client data to
+            ArcGIS Online (AGOL) web maps.
+%    \item Optimized FME Flow transfers of over \impt{100,000 geospatial features daily}
+%            to keep enterprise web maps current.
 %    \item Optimized application APIs to enable \impt{high-volume geospatial data transfer} (hundreds of thousands of features daily)
 %            from core databases to ArcGIS Online (AGOL) and ArcGIS Enterprise,
 %            directly supporting dynamic web mapping applications and data consumption.
@@ -511,23 +586,30 @@ Proficiency in performance tuning, code review, and mentorship of junior develop
 %            to engineering teams.
 %    \item Developed Python-based data loading tools (Jupyter Notebooks, GeoPandas, Rasterio, Folium) for the spatial data warehouse,
 %            integrating \impt{automated quality assurance procedures} to ensure data accuracy and accelerate reliable data integration.
-    \item Designed scalable Python and ArcPy tools for spatial data editing and
-            management in Agile sprints, using GitHub for code reviews, version
+    \item Designed scalable Python and ArcPy geoprocessing tools for spatial data editing
+            and management in Agile sprints, using GitHub for peer code reviews, version
             control, and CI/CD.
+%   \item Designed scalable Python and ArcPy tools for spatial data editing and
+%            management in Agile sprints, using GitHub for code reviews, version
+%            control, and CI/CD.
     \item Troubleshot GeoServer and PostgreSQL/PostGIS integration issues to keep OGC web
             services available. Mentored junior GIS analysts in Python and ArcPy development,
             and led \impt{usability testing of web GIS applications}.
 %   \item Resolved GeoServer and PostgreSQL/PostGIS integration issues to keep OGC web
 %            services available. Mentored junior GIS analysts on Python and ArcPy development
 %            and led \impt{usability testing on web GIS applications}.
-    \item Tested multiple \impt{geocoding services} and integrated the selected service to
-            convert address data into mapped point locations.
+%   \item Tested multiple \impt{geocoding services} and integrated the selected service to
+%           convert address data into mapped point locations.
 %   \item Integrated a \impt{geocoding service} to convert address data into mapped point locations.
 %   \item Mentored junior GIS analysts on Python and ArcPy development, trained GIS and
 %            non-GIS users, and led \impt{usability testing on web GIS applications}.
 %            Resolved GeoServer and PostgreSQL/PostGIS integration issues to keep OGC web services available.
-    \item Generated and maintained \impt{Google Earth Pro KML/KMZ visualizations} of
-            infrastructure project data for engineers and project stakeholders.
+    \item Built and maintained a \impt{KML/KMZ API} that delivered infrastructure project
+            data to Google Earth for engineers and stakeholders.
+%   \item Generated and maintained \impt{Google Earth Pro KML/KMZ visualizations} of
+%            infrastructure project data for engineers and stakeholders.
+%   \item Generated and maintained \impt{Google Earth Pro KML/KMZ visualizations} of
+%            infrastructure project data for engineers and project stakeholders.
 %    \item Developed and deployed Python-based tools and automations, including \impt{custom geoprocessing workflows} and data management scripts,
 %            to enhance the speed and efficiency of spatial web application support and data integrity across GeoServer and PostgreSQL.
 %    \item Improved the speed and efficiency of support staff tasks by streamlining
@@ -567,12 +649,19 @@ Proficiency in performance tuning, code review, and mentorship of junior develop
 %        \item Developed and deployed targeted surveys, providing insights into
 %                customer engagement and product utilization.
     \item Consulted with clients to translate business needs into GIS requirements,
-            assess project feasibility, recommend software, and design geodatabases.
-            Delivered maps and survey analytics to support client campaign planning.
+            assess project feasibility, recommend technical approaches and software, and
+            design geodatabases. Delivered cartographic products and survey analytics for
+            client campaign planning.
+%   \item Consulted with clients to translate business needs into GIS requirements,
+%            assess project feasibility, recommend software, and design geodatabases.
+%            Delivered maps and survey analytics to support client campaign planning.
     \item Built \impt{interactive web GIS apps} and dashboards using ArcGIS Experience
-            Builder, ArcGIS Online, JavaScript, HTML/CSS, and web APIs to
-            visualize survey results for executive clients. 
-            Automated end-to-end data cleaning in Python.
+            Builder, ArcGIS Online, JavaScript, and HTML/CSS to visualize survey results
+            for executive clients. Automated end-to-end data cleaning in Python.
+%   \item Built \impt{interactive web GIS apps} and dashboards using ArcGIS Experience
+%            Builder, ArcGIS Online, JavaScript, HTML/CSS, and web APIs to
+%            visualize survey results for executive clients.
+%            Automated end-to-end data cleaning in Python.
 \end{jobtasklist}
 
 
@@ -584,14 +673,22 @@ Proficiency in performance tuning, code review, and mentorship of junior develop
     {January 2013 -- October 2018}
 
 \begin{jobtasklist}
-    \item Built geodatabases, and maintained GIS user manuals, for
-            urban planning analyses.
+    \item Built geodatabases and maintained GIS user manuals for urban planning analyses.
+            Produced digital and hard-copy cartographic products and capital-improvement
+            recommendations, and presented findings to executives and regional stakeholders.
+%   \item Built geodatabases, and maintained GIS user manuals, for
+%            urban planning analyses.
+%            Produced digital and hard-copy maps and capital-improvement recommendations,
+%            and presented findings to executives and regional stakeholders.
 %   \item Built geodatabases and maintained GIS user manuals supporting
 %            urban planning analyses.
-            Produced digital and hard-copy maps and capital-improvement recommendations,
-            and presented findings to executives and regional stakeholders.
-    \item Implemented Python processing of \impt{over 150,000 transactions per day}
-            from a fleet of 700+ vehicles, revealing ridership patterns.
+    \item Designed paper field forms and the collection workflow for a \impt{bus stop
+            inventory}, gathered stop data on site,
+            and digitized and QA/QC'd the results in ArcMap.
+    \item Implemented a Python workflow that processed \impt{over 150,000 transactions per
+            day} from a fleet of 700+ vehicles, revealing ridership patterns for transit planners.
+%    \item Implemented Python processing of \impt{over 150,000 transactions per day}
+%            from a fleet of 700+ vehicles, revealing ridership patterns.
 %   \item Implemented a Python data pipeline that processed
 %            \impt{over 150,000 transactions per day}
 %            from a fleet of 700+ vehicles, revealing transit ridership patterns.
@@ -611,9 +708,11 @@ Proficiency in performance tuning, code review, and mentorship of junior develop
 %            inform policy and guide regional transit service planning.
 %        \item Conducted ongoing GIS data maintenance, manipulation, analysis, extraction, and generation
 %                and managing organizational geospatial data warehouse.
-    \item Received BC Transit's 2015 Recognizing \impt{Excellence and Values Award}
-            for contributing to a cross-departmental team that
-            improved data collection workflow for transit vehicle fareboxes.
+    \item Received BC Transit's 2015 Recognizing \impt{Excellence and Values Award} for
+            cross-departmental work that improved farebox data collection.
+%    \item Received BC Transit's 2015 Recognizing \impt{Excellence and Values Award}
+%            for contributing to a cross-departmental team that
+%            improved data collection workflow for transit vehicle fareboxes.
 \end{jobtasklist}
 
 
